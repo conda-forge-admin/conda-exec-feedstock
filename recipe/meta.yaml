@@ -1,6 +1,5 @@
 {% set name = "conda-exec" %}
 {% set version = "0.5.0" %}
-{% set python_min = "3.10" %}
 
 package:
   name: {{ name|lower }}
@@ -25,10 +24,10 @@ requirements:
     - hatch-vcs >=0.2.0
   run:
     - python >={{ python_min }}
-    - conda >=25.1
+    - conda >=26.10
     - packaging >=22.0
     - rich >=13.0
-    - tomli >=1.0
+    - tomli >=2.4.1
 
 test:
   imports:
